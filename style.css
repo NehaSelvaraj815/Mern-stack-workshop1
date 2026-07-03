@@ -1,0 +1,84 @@
+/* Reset CSS */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(
+        90deg,
+        rgb(184, 132, 226) 0%,
+        rgb(194, 72, 224) 35%,
+        rgb(204, 16, 204) 100%
+    );
+}
+
+/* Header */
+header{
+    text-align: center;
+    background-color: #fff;
+    padding: 20px;
+
+    box-shadow:
+        rgba(6, 24, 44, 0.4) 0px 0px 0px 2px,
+        rgba(6, 24, 44, 0.65) 0px 4px 6px -1px,
+        rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+}
+
+/* Colorful Heading */
+header h1{
+    font-size: 40px;
+    font-weight: bold;
+    background: linear-gradient(to right, rgb(49, 6, 6), orange, yellow, green, blue, indigo, violet);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 15px;
+}
+
+/* Navigation */
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+nav{
+    background-color: #f0f0f0;
+    padding: 10px 0;
+    box-shadow: rgba(241,238,238,0.975) 0px;
+}
+
+
+nav ul li a{
+    color: #010911;
+    padding: 0.5em 1em;
+    border-radius: 5px;
+    text-decoration: none;
+
+}
+nav ul li a:hover{
+    background-color: #f0f0f0;
+    color: #010911;
+    transform: translateY(-2px);
+}
+#skills{
+    display: flex;
+    gap: 1.5em;
+    justify-content: start;
+
+}
+#skills figure img {
+    width: 5rem;
+    margin-bottom: 1rem;
+}
+
+.fig {
+    text-align: center;
+    padding: 1.5rem;
+    min-width: 9.375rem;
+    border: 2px solid rgba(23, 17, 78, 0.2);
+    border-radius: 5px;
+}
